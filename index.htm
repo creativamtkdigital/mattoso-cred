@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mattoso Cred Soluções Financeiras | Empréstimo Consignado, FGTS e Financiamentos</title>
+  <meta name="description" content="Mattoso Cred Soluções Financeiras, em Balneário Camboriú, oferece empréstimo consignado, antecipação do FGTS, financiamentos e crédito pessoal com atendimento online para todo o Brasil. Simulação gratuita, segura e sem compromisso.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .fade-up { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .accordion-content { max-height: 0; overflow: hidden; transition: max-height .3s ease-out, padding .3s ease; }
+    .accordion-content.open { max-height: 500px; padding-bottom: 1.25rem; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 selection:bg-amber-500/30 selection:text-amber-900">
+
+  <!-- NAVBAR -->
+  <header id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-transparent py-5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg overflow-hidden bg-amber-500 flex items-center justify-center">
+            <img src="logomattoso.jpeg" alt="Mattoso Cred Soluções Financeiras" class="w-full h-full object-cover">
+          </div>
+          <div>
+            <span class="text-white font-bold text-lg leading-none">Mattoso Cred</span>
+            <span class="block text-amber-500 text-xs font-semibold tracking-[0.16em] uppercase">Soluções Financeiras</span>
+          </div>
+        </div>
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+          <a href="#topo" class="text-slate-200 hover:text-amber-500 transition-colors">Início</a>
+          <a href="#servicos" class="text-slate-200 hover:text-amber-500 transition-colors">Serviços</a>
+          <a href="#sobre" class="text-slate-200 hover:text-amber-500 transition-colors">Sobre Nós</a>
+          <a href="#depoimentos" class="text-slate-200 hover:text-amber-500 transition-colors">Depoimentos</a>
+          <a href="#faq" class="text-slate-200 hover:text-amber-500 transition-colors">FAQ</a>
+          <a href="https://wa.me/5547984565301" target="_blank" class="bg-amber-500 hover:bg-amber-400 text-slate-900 px-5 py-2.5 rounded-full font-semibold shadow-lg shadow-amber-500/25 flex items-center gap-2">
+            <i data-lucide="phone" class="w-4 h-4"></i> Fale Conosco
+          </a>
+        </nav>
+        <button id="mobile-menu-btn" class="md:hidden text-white p-2">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-slate-900 border-t border-slate-800 shadow-xl">
+      <div class="flex flex-col px-4 py-6 gap-4">
+        <a href="#topo" class="mobile-link text-slate-200 hover:text-amber-500 text-base font-medium py-2 border-b border-slate-800">Início</a>
+        <a href="#servicos" class="mobile-link text-slate-200 hover:text-amber-500 text-base font-medium py-2 border-b border-slate-800">Serviços</a>
+        <a href="#sobre" class="mobile-link text-slate-200 hover:text-amber-500 text-base font-medium py-2 border-b border-slate-800">Sobre Nós</a>
+        <a href="#depoimentos" class="mobile-link text-slate-200 hover:text-amber-500 text-base font-medium py-2 border-b border-slate-800">Depoimentos</a>
+        <a href="#faq" class="mobile-link text-slate-200 hover:text-amber-500 text-base font-medium py-2 border-b border-slate-800">FAQ</a>
+        <a href="https://wa.me/5547984565301" target="_blank" class="bg-amber-500 text-slate-900 px-5 py-3 rounded-lg font-bold text-center mt-4 flex items-center justify-center gap-2">
+          <i data-lucide="phone" class="w-5 h-5"></i> Falar com Especialista
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- HERO -->
+    <section class="relative min-h-[90vh] flex items-center pt-20 bg-slate-900 overflow-hidden">
+      <div class="absolute inset-0 opacity-15">
+        <div class="absolute inset-0 bg-[url('fotomattoso8.jpeg')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/95 to-slate-900/75"></div>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full py-12 lg:py-0">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="max-w-2xl fade-up">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800/70 border border-slate-700 mb-6">
+              <span class="h-2 w-2 rounded-full bg-amber-500 animate-pulse"></span>
+              <span class="text-slate-300 text-xs font-semibold tracking-[0.16em] uppercase">Atendimento online para todo o Brasil</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-[1.05] mb-6 tracking-tight">
+              Crédito inteligente para <span class="text-amber-400">realizar seus projetos</span> com segurança.
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 mb-8 leading-relaxed">
+              Especialistas em empréstimos, financiamentos e antecipação de FGTS em Balneário Camboriú e região. Análise personalizada, transparência e agilidade para você tomar a melhor decisão financeira, com atendimento 100% online para todo o Brasil.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 mb-10">
+              <a href="https://wa.me/5547984565301" target="_blank"
+                 class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-900 px-8 py-4 rounded-lg font-bold text-lg transition-all shadow-lg shadow-amber-500/25 group">
+                Fazer Simulação Gratuita
+                <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+              </a>
+              <a href="#servicos"
+                 class="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all border border-slate-700">
+                Conhecer Serviços
+              </a>
+            </div>
+            <div class="flex flex-wrap gap-6 text-sm text-slate-300 font-medium">
+              <div class="flex items-center gap-2">
+                <i data-lucide="shield-check" class="w-5 h-5 text-amber-500"></i>
+                <span>100% seguro</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <i data-lucide="clock" class="w-5 h-5 text-amber-500"></i>
+                <span>Análise ágil</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500"></i>
+                <span>Sem burocracia</span>
+              </div>
+            </div>
+          </div>
+          <div class="hidden lg:block relative fade-up" style="transition-delay:200ms;">
+            <div class="absolute inset-0 bg-gradient-to-tr from-amber-500/20 to-transparent rounded-3xl blur-3xl"></div>
+            <div class="relative rounded-3xl shadow-2xl border border-slate-700/50 overflow-hidden h-[560px] w-full bg-slate-900/60 flex items-center justify-center">
+              <img src="fotomattoso9.jpeg" alt="Soluções financeiras da Mattoso Cred" class="object-contain max-h-full max-w-full">
+            </div>
+            <div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-2xl shadow-xl border border-slate-100 max-w-xs">
+              <div class="flex items-center gap-4 mb-3">
+                <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center">
+                  <i data-lucide="check-circle-2" class="w-6 h-6 text-emerald-600"></i>
+                </div>
+                <div>
+                  <p class="text-slate-900 font-bold">Crédito aprovado</p>
+                  <p class="text-slate-500 text-sm">Rápido e sem complicação</p>
+                </div>
+              </div>
+              <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                <div class="bg-emerald-500 h-full w-full"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section class="py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 fade-up">
+          <h2 class="text-amber-600 font-semibold tracking-[0.16em] uppercase text-sm mb-2">
+            Por que escolher a Mattoso Cred?
+          </h2>
+          <p class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+            Compromisso com o seu bem-estar financeiro
+          </p>
+          <p class="mt-4 text-xl text-slate-500">
+            Mais do que crédito, oferecemos orientação especializada para que você tome decisões com segurança e tranquilidade.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition-shadow fade-up">
+            <div class="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mb-6">
+              <i data-lucide="shield" class="w-6 h-6 text-amber-600"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Segurança e transparência</h3>
+            <p class="text-slate-600">Operações 100% seguras, com clareza em todas as etapas e condições do seu contrato.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition-shadow fade-up" style="transition-delay:80ms;">
+            <div class="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mb-6">
+              <i data-lucide="zap" class="w-6 h-6 text-amber-600"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Agilidade na análise</h3>
+            <p class="text-slate-600">Processos otimizados para que você tenha a resposta e o crédito que precisa no menor tempo possível.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition-shadow fade-up" style="transition-delay:160ms;">
+            <div class="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mb-6">
+              <i data-lucide="target" class="w-6 h-6 text-amber-600"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Soluções personalizadas</h3>
+            <p class="text-slate-600">Buscamos a alternativa mais adequada para o seu perfil, garantindo as melhores taxas.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition-shadow fade-up" style="transition-delay:240ms;">
+            <div class="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mb-6">
+              <i data-lucide="users" class="w-6 h-6 text-amber-600"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Atendimento humanizado</h3>
+            <p class="text-slate-600">Suporte profissional e dedicado, orientando você para decisões financeiras conscientes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8 fade-up">
+          <div class="max-w-2xl">
+            <h2 class="text-amber-600 font-semibold tracking-[0.16em] uppercase text-sm mb-2">
+              Nossas soluções em crédito
+            </h2>
+            <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+              Linhas de crédito sob medida para suas necessidades
+            </p>
+          </div>
+          <a href="https://wa.me/5547984565301" target="_blank"
+             class="inline-flex items-center gap-2 text-amber-600 font-semibold hover:text-amber-700 transition-colors group">
+            Falar com um consultor
+            <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Empréstimo consignado -->
+          <article class="group relative bg-slate-50 rounded-3xl p-8 sm:p-10 border border-slate-100 hover:bg-slate-900 transition-colors duration-500 overflow-hidden fade-up">
+            <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
+              <i data-lucide="landmark" class="w-32 h-32 text-slate-900 group-hover:text-white"></i>
+            </div>
+            <div class="relative z-10">
+              <div class="w-14 h-14 bg-white group-hover:bg-slate-800 rounded-2xl flex items-center justify-center mb-8 shadow-sm transition-colors">
+                <i data-lucide="landmark" class="w-7 h-7 text-amber-500"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-slate-900 group-hover:text-white mb-4 transition-colors">
+                Empréstimo consignado
+              </h3>
+              <p class="text-slate-600 group-hover:text-slate-300 mb-6 leading-relaxed transition-colors">
+                Para aposentados e pensionistas do INSS, servidores públicos e trabalhadores com convênio. As menores taxas do mercado com desconto em folha.
+              </p>
+              <ul class="space-y-2 text-sm text-slate-700 group-hover:text-slate-200 transition-colors font-medium">
+                <li>• Taxas reduzidas</li>
+                <li>• Prazos estendidos</li>
+                <li>• Sem consulta ao SPC/Serasa</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Antecipação FGTS -->
+          <article class="group relative bg-slate-50 rounded-3xl p-8 sm:p-10 border border-slate-100 hover:bg-slate-900 transition-colors duration-500 overflow-hidden fade-up" style="transition-delay:100ms;">
+            <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
+              <i data-lucide="wallet" class="w-32 h-32 text-slate-900 group-hover:text-white"></i>
+            </div>
+            <div class="relative z-10">
+              <div class="w-14 h-14 bg-white group-hover:bg-slate-800 rounded-2xl flex items-center justify-center mb-8 shadow-sm transition-colors">
+                <i data-lucide="wallet" class="w-7 h-7 text-amber-500"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-slate-900 group-hover:text-white mb-4 transition-colors">
+                Antecipação do FGTS
+              </h3>
+              <p class="text-slate-600 group-hover:text-slate-300 mb-6 leading-relaxed transition-colors">
+                Libere o saldo do seu FGTS de forma rápida e segura. Dinheiro na conta sem comprometer seu orçamento mensal.
+              </p>
+              <ul class="space-y-2 text-sm text-slate-700 group-hover:text-slate-200 transition-colors font-medium">
+                <li>• Dinheiro rápido</li>
+                <li>• Não compromete a renda</li>
+                <li>• Contratação 100% digital</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Financiamentos -->
+          <article class="group relative bg-slate-50 rounded-3xl p-8 sm:p-10 border border-slate-100 hover:bg-slate-900 transition-colors duration-500 overflow-hidden fade-up">
+            <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
+              <i data-lucide="home" class="w-32 h-32 text-slate-900 group-hover:text-white"></i>
+            </div>
+            <div class="relative z-10">
+              <div class="w-14 h-14 bg-white group-hover:bg-slate-800 rounded-2xl flex items-center justify-center mb-8 shadow-sm transition-colors">
+                <i data-lucide="home" class="w-7 h-7 text-amber-500"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-slate-900 group-hover:text-white mb-4 transition-colors">Financiamentos</h3>
+              <p class="text-slate-600 group-hover:text-slate-300 mb-6 leading-relaxed transition-colors">
+                Realize o sonho da casa própria ou troque de veículo com as melhores condições de financiamento do mercado.
+              </p>
+              <ul class="space-y-2 text-sm text-slate-700 group-hover:text-slate-200 transition-colors font-medium">
+                <li>• Imóveis e veículos</li>
+                <li>• Análise personalizada</li>
+                <li>• Acompanhamento completo</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Outras modalidades -->
+          <article class="group relative bg-slate-50 rounded-3xl p-8 sm:p-10 border border-slate-100 hover:bg-slate-900 transition-colors duration-500 overflow-hidden fade-up" style="transition-delay:100ms;">
+            <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
+              <i data-lucide="briefcase" class="w-32 h-32 text-slate-900 group-hover:text-white"></i>
+            </div>
+            <div class="relative z-10">
+              <div class="w-14 h-14 bg-white group-hover:bg-slate-800 rounded-2xl flex items-center justify-center mb-8 shadow-sm transition-colors">
+                <i data-lucide="briefcase" class="w-7 h-7 text-amber-500"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-slate-900 group-hover:text-white mb-4 transition-colors">Outras modalidades</h3>
+              <p class="text-slate-600 group-hover:text-slate-300 mb-6 leading-relaxed transition-colors">
+                Analisamos seu perfil para oferecer linhas de crédito pessoal, refinanciamentos e portabilidade com troco.
+              </p>
+              <ul class="space-y-2 text-sm text-slate-700 group-hover:text-slate-200 transition-colors font-medium">
+                <li>• Crédito pessoal</li>
+                <li>• Refinanciamento</li>
+                <li>• Portabilidade</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUTOS EM DESTAQUE (texto das artes) -->
+    <section class="py-16 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 fade-up">
+          <h2 class="text-amber-600 font-semibold tracking-[0.16em] uppercase text-sm mb-2">
+            Produtos em destaque
+          </h2>
+          <p class="text-2xl md:text-3xl font-extrabold text-slate-900">
+            As soluções mais buscadas na Mattoso Cred
+          </p>
+          <p class="mt-4 text-slate-500 text-lg">
+            Serviços pensados para liberar crédito de forma rápida, segura e alinhada ao seu momento financeiro.
+          </p>
+        </div>
+        <div class="grid gap-8 md:grid-cols-3">
+          <article class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 fade-up">
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Saque / antecipação de FGTS</h3>
+            <p class="text-slate-600 mb-4">
+              Utilize parte do seu FGTS de forma programada, sem precisar esperar o saque-aniversário ou rescisão. A Mattoso Cred orienta todo o processo para você acessar esse recurso com segurança.
+            </p>
+            <ul class="text-slate-600 space-y-1 text-sm">
+              <li>• Liberação organizada do saldo disponível</li>
+              <li>• Processo acompanhado por especialista</li>
+              <li>• Condições claras antes de qualquer assinatura</li>
+            </ul>
+          </article>
+          <article class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 fade-up" style="transition-delay:80ms;">
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Empréstimo consignado INSS</h3>
+            <p class="text-slate-600 mb-4">
+              Crédito com parcelas descontadas direto do benefício, ideal para aposentados e pensionistas do INSS que buscam taxas menores e parcelas que cabem no bolso.
+            </p>
+            <ul class="text-slate-600 space-y-1 text-sm">
+              <li>• Taxas mais baixas que o crédito pessoal comum</li>
+              <li>• Prazos mais longos para facilitar o pagamento</li>
+              <li>• Orientação completa sobre margem e condições</li>
+            </ul>
+          </article>
+          <article class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 fade-up" style="transition-delay:160ms;">
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Crédito com garantia de veículos</h3>
+            <p class="text-slate-600 mb-4">
+              Utilize o seu carro quitado como garantia para conseguir crédito com taxas mais baixas. Você continua usando o veículo normalmente enquanto paga o contrato.
+            </p>
+            <ul class="text-slate-600 space-y-1 text-sm">
+              <li>• Taxas reduzidas por ter um bem em garantia</li>
+              <li>• Possibilidade de valores mais altos de crédito</li>
+              <li>• Processo transparente, sem letras miúdas</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA VISUAL COM ARTES (6 cards) -->
+    <section class="py-16 bg-slate-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-8 text-center text-slate-200 fade-up">
+          <p class="text-sm font-semibold tracking-[0.16em] uppercase text-amber-400 mb-2">
+            Alguns materiais da Mattoso Cred
+          </p>
+          <p class="text-lg text-slate-300">
+            Artes utilizadas no dia a dia para comunicar benefícios e condições de crédito.
+          </p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="bg-slate-800/70 rounded-2xl border border-slate-700 shadow-lg overflow-hidden flex items-center justify-center p-4">
+            <img src="fotomattoso2.jpeg" alt="Divulgação Mattoso Cred 2" class="object-contain w-full h-56">
+          </div>
+          <div class="bg-slate-800/70 rounded-2xl border border-slate-700 shadow-lg overflow-hidden flex items-center justify-center p-4">
+            <img src="fotomattoso3.jpeg" alt="Divulgação Mattoso Cred 3" class="object-contain w-full h-56">
+          </div>
+          <div class="bg-slate-800/70 rounded-2xl border border-slate-700 shadow-lg overflow-hidden flex items-center justify-center p-4">
+            <img src="fotomattoso4.jpeg" alt="Divulgação Mattoso Cred 4" class="object-contain w-full h-56">
+          </div>
+          <div class="bg-slate-800/70 rounded-2xl border border-slate-700 shadow-lg overflow-hidden flex items-center justify-center p-4">
+            <img src="fotomattoso5.jpeg" alt="Divulgação Mattoso Cred 5" class="object-contain w-full h-56">
+          </div>
+          <div class="bg-slate-800/70 rounded-2xl border border-slate-700 shadow-lg overflow-hidden flex items-center justify-center p-4">
+            <img src="fotomattoso6.jpeg" alt="Divulgação Mattoso Cred 6" class="object-contain w-full h-56">
+          </div>
+          <div class="bg-slate-800/70 rounded-2xl border border-slate-700 shadow-lg overflow-hidden flex items-center justify-center p-4">
+            <img src="fotomattoso7.jpeg" alt="Divulgação Mattoso Cred 7" class="object-contain w-full h-56">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="py-24 bg-slate-900 text-white overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-amber-500/10 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-blue-500/10 blur-3xl"></div>
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center relative z-10">
+          <!-- texto -->
+          <div class="fade-up">
+            <h2 class="text-amber-500 font-semibold tracking-[0.16em] uppercase text-sm mb-2">
+              Sobre a Mattoso Cred
+            </h2>
+            <h3 class="text-3xl md:text-4xl font-bold mb-6 leading-tight">
+              Mais de 15 anos de experiência no mercado financeiro
+            </h3>
+            <p class="text-slate-300 text-lg mb-4 leading-relaxed">
+              À frente da empresa está <strong class="text-white">Priscila Mattoso</strong>, profissional com sólida atuação em instituições bancárias. A Mattoso Cred atua a partir de Balneário Camboriú, com atendimento online para todo o Brasil, oferecendo orientação especializada em empréstimo consignado, antecipação do FGTS, financiamentos e crédito pessoal.
+            </p>
+            <p class="text-slate-300 text-lg mb-4 leading-relaxed">
+              Após atuar em grandes instituições financeiras, como Santander e Agibank, Priscila Mattoso decidiu empreender e, em 2025, fundou a Mattoso Cred. São mais de 15 anos de experiência no mercado, sempre com foco em crédito responsável e em soluções que façam sentido para cada cliente.
+            </p>
+            <p class="text-slate-300 text-lg mb-8 leading-relaxed">
+              Ao longo dessa trajetória, construiu uma carteira sólida, baseada em confiança, proximidade e relacionamentos duradouros – muitos clientes que começaram como atendimento financeiro hoje se tornaram verdadeiras amizades.
+            </p>
+
+            <div class="space-y-5 mb-10">
+              <div class="flex items-start gap-3">
+                <div class="mt-1 bg-amber-500/20 p-1 rounded-full">
+                  <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500"></i>
+                </div>
+                <p class="text-slate-200 font-medium">Crédito consciente e responsável</p>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="mt-1 bg-amber-500/20 p-1 rounded-full">
+                  <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500"></i>
+                </div>
+                <p class="text-slate-200 font-medium">Atendimento online para todo o Brasil</p>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="mt-1 bg-amber-500/20 p-1 rounded-full">
+                  <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500"></i>
+                </div>
+                <p class="text-slate-200 font-medium">Foco na melhor alternativa para o seu perfil</p>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="mt-1 bg-amber-500/20 p-1 rounded-full">
+                  <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500"></i>
+                </div>
+                <p class="text-slate-200 font-medium">Agilidade e transparência em cada etapa</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-8 border-t border-slate-800 pt-8">
+              <div>
+                <div class="flex items-center gap-3 mb-2">
+                  <i data-lucide="award" class="w-6 h-6 text-amber-500"></i>
+                  <span class="text-3xl font-bold text-white">15+</span>
+                </div>
+                <p class="text-slate-400 text-sm font-medium uppercase tracking-[0.16em]">
+                  Anos de experiência
+                </p>
+              </div>
+              <div>
+                <div class="flex items-center gap-3 mb-2">
+                  <i data-lucide="trending-up" class="w-6 h-6 text-amber-500"></i>
+                  <span class="text-3xl font-bold text-white">100%</span>
+                </div>
+                <p class="text-slate-400 text-sm font-medium uppercase tracking-[0.16em]">
+                  Foco no cliente
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- foto -->
+          <div class="relative fade-up" style="transition-delay:200ms;">
+            <div class="aspect-[4/5] rounded-3xl overflow-hidden border border-slate-700/50 shadow-2xl relative">
+              <img src="fotomattoso_priscila.jpeg" alt="Priscila Mattoso, fundadora da Mattoso Cred Soluções Financeiras" class="object-cover w-full h-full">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/30 to-transparent"></div>
+              <div class="absolute bottom-0 left-0 p-8">
+                <p class="text-2xl font-bold text-white mb-1">Priscila Mattoso</p>
+                <p class="text-amber-400 font-medium">Especialista Financeira & Fundadora</p>
+              </div>
+            </div>
+            <div class="absolute top-8 -right-8 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 hidden md:block">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center">
+                  <i data-lucide="award" class="w-5 h-5 text-amber-600"></i>
+                </div>
+                <div>
+                  <p class="text-slate-900 font-bold text-sm">Especialista</p>
+                  <p class="text-slate-500 text-xs">Mais de 15 anos no mercado financeiro</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 fade-up">
+          <h2 class="text-amber-600 font-semibold tracking-[0.16em] uppercase text-sm mb-2">Depoimentos</h2>
+          <p class="text-3xl sm:text-4xl font-extrabold text-slate-900">O que dizem nossos clientes</p>
+          <p class="mt-4 text-xl text-slate-500">A satisfação de quem confiou na Mattoso Cred para realizar seus projetos.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <article class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 relative fade-up">
+            <i data-lucide="quote" class="absolute top-8 right-8 w-10 h-10 text-slate-100"></i>
+            <div class="flex gap-1 mb-6">
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+            </div>
+            <p class="text-slate-700 mb-8 italic leading-relaxed">
+              "Atendimento excelente! A Priscila me explicou tudo com muita clareza sobre o consignado. Consegui a liberação do crédito rápido e sem sair de casa."
+            </p>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center text-slate-500 font-bold text-lg">C</div>
+              <div>
+                <p class="text-slate-900 font-bold">Carlos Eduardo</p>
+                <p class="text-slate-500 text-sm">Aposentado INSS</p>
+              </div>
+            </div>
+          </article>
+          <article class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 relative fade-up" style="transition-delay:80ms;">
+            <i data-lucide="quote" class="absolute top-8 right-8 w-10 h-10 text-slate-100"></i>
+            <div class="flex gap-1 mb-6">
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+            </div>
+            <p class="text-slate-700 mb-8 italic leading-relaxed">
+              "Profissionalismo do início ao fim. Fizeram uma análise detalhada e encontraram a melhor taxa para o meu perfil. Recomendo de olhos fechados."
+            </p>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center text-slate-500 font-bold text-lg">M</div>
+              <div>
+                <p class="text-slate-900 font-bold">Mariana Silva</p>
+                <p class="text-slate-500 text-sm">Servidora pública</p>
+              </div>
+            </div>
+          </article>
+          <article class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 relative fade-up" style="transition-delay:160ms;">
+            <i data-lucide="quote" class="absolute top-8 right-8 w-10 h-10 text-slate-100"></i>
+            <div class="flex gap-1 mb-6">
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-amber-500 text-amber-500"></i>
+            </div>
+            <p class="text-slate-700 mb-8 italic leading-relaxed">
+              "A antecipação do FGTS foi super ágil. O processo digital é muito seguro e a equipe da Mattoso Cred me deu suporte o tempo todo pelo WhatsApp."
+            </p>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center text-slate-500 font-bold text-lg">R</div>
+              <div>
+                <p class="text-slate-900 font-bold">Roberto Almeida</p>
+                <p class="text-slate-500 text-sm">Empresário</p>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="mt-16 text-center fade-up">
+          <a href="https://share.google/4DM8Bb3hV3ekLPLX1" target="_blank"
+             class="inline-flex items-center gap-2 text-slate-600 hover:text-amber-600 font-medium transition-colors">
+            <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_92x30dp.png" alt="Google" class="h-6">
+            Veja mais avaliações no Google Meu Negócio
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-24 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 fade-up">
+          <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+            <i data-lucide="help-circle" class="w-6 h-6 text-amber-600"></i>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Dúvidas frequentes</h2>
+          <p class="mt-4 text-xl text-slate-500">Respostas claras para as principais perguntas dos nossos clientes.</p>
+        </div>
+
+        <div class="space-y-4 fade-up">
+          <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-50">
+            <button class="faq-btn w-full flex items-center justify-between p-6 text-left">
+              <span class="text-lg font-bold text-slate-900">Como funciona o atendimento online?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 text-amber-600 transition-transform"></i>
+            </button>
+            <div class="accordion-content px-6 pt-4 text-slate-600 leading-relaxed border-t border-slate-200">
+              Nosso atendimento é 100% digital e seguro. Você entra em contato pelo WhatsApp, fazemos a simulação do seu empréstimo ou financiamento, enviamos as propostas e, após sua aprovação, o contrato é assinado digitalmente com validade jurídica.
+            </div>
+          </div>
+
+          <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-50">
+            <button class="faq-btn w-full flex items-center justify-between p-6 text-left">
+              <span class="text-lg font-bold text-slate-900">A Mattoso Cred atende apenas em Balneário Camboriú?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 text-amber-600 transition-transform"></i>
+            </button>
+            <div class="accordion-content px-6 pt-4 text-slate-600 leading-relaxed border-t border-slate-200">
+              Não. Nossa sede fica na região de Balneário Camboriú, mas realizamos atendimento online para clientes de todo o Brasil com a mesma segurança e agilidade.
+            </div>
+          </div>
+
+          <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-50">
+            <button class="faq-btn w-full flex items-center justify-between p-6 text-left">
+              <span class="text-lg font-bold text-slate-900">Preciso pagar alguma taxa antecipada?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 text-amber-600 transition-transform"></i>
+            </button>
+            <div class="accordion-content px-6 pt-4 text-slate-600 leading-relaxed border-t border-slate-200">
+              NÃO! A Mattoso Cred nunca cobra taxas antecipadas para liberação de crédito. Essa é uma prática ilegal. Nossos serviços são remunerados pelas instituições financeiras parceiras.
+            </div>
+          </div>
+
+          <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-50">
+            <button class="faq-btn w-full flex items-center justify-between p-6 text-left">
+              <span class="text-lg font-bold text-slate-900">Quem pode fazer o empréstimo consignado?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 text-amber-600 transition-transform"></i>
+            </button>
+            <div class="accordion-content px-6 pt-4 text-slate-600 leading-relaxed border-t border-slate-200">
+              Aposentados e pensionistas do INSS, servidores públicos (federais, estaduais e municipais) e trabalhadores de empresas privadas com convênio ativo.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="py-24 bg-amber-500 relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10 bg-slate-900 mix-blend-multiply"></div>
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center fade-up">
+        <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-6">Pronto para dar o próximo passo?</h2>
+        <p class="text-xl text-slate-800 mb-10 max-w-2xl mx-auto font-medium">
+          Fale com nossos especialistas agora mesmo. Fazemos uma simulação gratuita e sem compromisso para você.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="https://wa.me/5547984565301" target="_blank"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-xl shadow-slate-900/25 group">
+            <i data-lucide="phone" class="w-5 h-5"></i> Chamar no WhatsApp
+            <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform ml-1"></i>
+          </a>
+        </div>
+        <p class="mt-6 text-sm text-slate-800 font-medium">Atendimento rápido, seguro e 100% online.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-300 py-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        <div class="lg:col-span-1">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-lg overflow-hidden bg-amber-500 flex items-center justify-center">
+              <img src="logomattoso.jpeg" alt="Mattoso Cred Soluções Financeiras" class="w-full h-full object-cover">
+            </div>
+            <div>
+              <p class="text-white font-bold text-lg leading-none">Mattoso Cred</p>
+              <span class="text-amber-500 text-xs font-semibold tracking-[0.16em] uppercase">Soluções Financeiras</span>
+            </div>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6">
+            Orientação especializada em empréstimos e financiamentos. Crédito consciente, seguro e ágil para todo o Brasil.
+          </p>
+          <div class="flex gap-4">
+            <a href="https://instagram.com/mattosocred" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-amber-500 hover:text-slate-900 transition-colors">
+              <i data-lucide="instagram" class="w-5 h-5"></i>
+            </a>
+            <a href="https://share.google/4DM8Bb3hV3ekLPLX1" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-amber-500 hover:text-slate-900 transition-colors">
+              <i data-lucide="external-link" class="w-5 h-5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-white font-bold mb-6 uppercase tracking-[0.16em] text-sm">Serviços</h3>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#servicos" class="hover:text-amber-500 transition-colors">Empréstimo consignado</a></li>
+            <li><a href="#servicos" class="hover:text-amber-500 transition-colors">Antecipação do FGTS</a></li>
+            <li><a href="#servicos" class="hover:text-amber-500 transition-colors">Financiamentos</a></li>
+            <li><a href="#servicos" class="hover:text-amber-500 transition-colors">Crédito pessoal</a></li>
+            <li><a href="#servicos" class="hover:text-amber-500 transition-colors">Refinanciamentos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-white font-bold mb-6 uppercase tracking-[0.16em] text-sm">Links úteis</h3>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#topo" class="hover:text-amber-500 transition-colors">Início</a></li>
+            <li><a href="#sobre" class="hover:text-amber-500 transition-colors">Sobre nós</a></li>
+            <li><a href="#depoimentos" class="hover:text-amber-500 transition-colors">Depoimentos</a></li>
+            <li><a href="#faq" class="hover:text-amber-500 transition-colors">Dúvidas frequentes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-white font-bold mb-6 uppercase tracking-[0.16em] text-sm">Contato</h3>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <i data-lucide="phone" class="w-5 h-5 text-amber-500 shrink-0 mt-0.5"></i>
+              <a href="https://wa.me/5547984565301" target="_blank" class="hover:text-amber-500 transition-colors">
+                (47) 98456-5301
+              </a>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="map-pin" class="w-5 h-5 text-amber-500 shrink-0 mt-0.5"></i>
+              <span>Balneário Camboriú, SC<br>Atendimento online para todo o Brasil</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+        <p>© 2026 Mattoso Cred Soluções Financeiras. Todos os direitos reservados.</p>
+        <p class="flex items-center gap-1">
+          Desenvolvido por
+          <a href="https://creativa-mkt-digital.netlify.app/" target="_blank" class="text-slate-400 hover:text-amber-500 font-medium transition-colors">
+            Creativa Mtk Digital
+          </a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO WHATSAPP FIXO -->
+  <a href="https://wa.me/5547984565301" target="_blank"
+     class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#128C7E] text-white p-4 rounded-full shadow-2xl transition-colors group flex items-center justify-center">
+    <i data-lucide="message-circle" class="w-8 h-8"></i>
+    <span class="absolute inset-0 rounded-full border-2 border-[#25D366] animate-ping opacity-75"></span>
+    <span class="absolute right-full mr-4 bg-slate-900 text-white text-sm font-medium px-3 py-1.5 rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-lg">
+      Fale com um especialista
+      <span class="absolute top-1/2 -right-1 -translate-y-1/2 border-4 border-transparent border-l-slate-900"></span>
+    </span>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script>
+    lucide.createIcons();
+
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        navbar.classList.add('bg-slate-900/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+        navbar.classList.remove('bg-transparent', 'py-5');
+      } else {
+        navbar.classList.add('bg-transparent', 'py-5');
+        navbar.classList.remove('bg-slate-900/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+      }
+    });
+
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    const faqBtns = document.querySelectorAll('.faq-btn');
+    faqBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('i[data-lucide="chevron-down"]');
+
+        document.querySelectorAll('.accordion-content').forEach(c => {
+          if (c !== content) c.classList.remove('open');
+        });
+        document.querySelectorAll('.faq-btn i[data-lucide="chevron-down"]').forEach(i => {
+          if (i !== icon) i.classList.remove('rotate-180');
+        });
+
+        content.classList.toggle('open');
+        icon.classList.toggle('rotate-180');
+      });
+    });
+
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
